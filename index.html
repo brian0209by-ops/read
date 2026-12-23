@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="六篇運動管理論文的案例導向與證據鏈研讀室"><title>ODI × CEL 論文研讀室</title><style>html{color-scheme:light dark;background:light-dark(#f5f3eb,#202722);font-family:system-ui,sans-serif}body{margin:0;padding:clamp(8px,3vw,36px)}@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style></head><body>
+<div id="odi-reader">
+<style>
+#odi-reader{color-scheme:light dark;--page:light-dark(#f5f3eb,#202722);--sheet:light-dark(#fdfcf7,#27312b);--ink:light-dark(#21332b,#e7e9dc);--muted:light-dark(#596b60,#b2c0af);--rule:light-dark(#d7dcd0,#46554b);--accent:light-dark(#006755,#a8d9c5);--accent-fg:light-dark(#fffdf5,#183328);--wash:light-dark(#e4eee3,#364b3d);--notice:light-dark(#f0e6d4,#4b4030);font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;color:var(--ink);font-size:14px;line-height:1.6;min-width:0}
+#odi-reader *{box-sizing:border-box}#odi-reader .shell{background:var(--page);border:1px solid var(--rule);border-radius:12px;overflow:hidden}#odi-reader .mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 24px;border-bottom:1px solid var(--rule);flex-wrap:wrap}#odi-reader .brand{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:650;letter-spacing:.02em}#odi-reader .mark{display:flex;align-items:center;justify-content:center;width:33px;height:33px;border:1px solid var(--accent);border-radius:50%;font-family:Georgia,serif;font-size:18px;color:var(--accent)}#odi-reader .muted{font-size:12px;color:var(--muted)}#odi-reader .headtools{display:flex;align-items:center;gap:7px;flex-wrap:wrap}#odi-reader button,#odi-reader select{font:inherit;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:7px 11px;min-height:36px}#odi-reader button:hover:not(:disabled){border-color:var(--accent)}#odi-reader button[aria-pressed=true]{background:var(--wash);color:var(--accent);border-color:var(--accent)}#odi-reader button:disabled{opacity:.45}#odi-reader .navrow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 24px;border-bottom:1px solid var(--rule);flex-wrap:wrap}#odi-reader .navrow select{max-width:100%;min-width:0;font-weight:600;flex:1}#odi-reader .progressbox{min-width:140px;max-width:180px;flex:1}#odi-reader .progressline{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}#odi-reader .track{height:5px;background:var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}#odi-reader .fill{height:100%;background:var(--accent);width:0;transition:width .2s}#odi-reader .layout{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:490px}#odi-reader .side{padding:22px 12px 25px 20px;border-right:1px solid var(--rule)}#odi-reader .side h3{font-size:12px;margin:0 0 13px;color:var(--muted);font-weight:500}#odi-reader .step{width:100%;text-align:left;border:0;border-left:2px solid transparent;border-radius:0;background:transparent;display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 8px;min-height:38px;line-height:1.45}#odi-reader .step[aria-current=step]{background:var(--wash);color:var(--accent);border-left-color:var(--accent);font-weight:650}#odi-reader .no{font-family:Georgia,serif;font-size:12px;color:var(--muted)}#odi-reader .tick{margin-left:auto;color:var(--accent)}#odi-reader .main{padding:27px 30px 30px;min-width:0}#odi-reader .reading{max-width:640px;margin:0 auto}#odi-reader .paper-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 8px}#odi-reader .papername{font-size:15px;font-weight:600;color:var(--ink);margin:0 0 4px}#odi-reader .english{font-family:Georgia,serif;font-size:13px;color:var(--muted);line-height:1.5;margin:0 0 18px}#odi-reader a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}#odi-reader .article{background:var(--sheet);border-top:3px solid var(--accent);padding:24px 26px 21px;border-radius:3px 3px 8px 8px}#odi-reader .sectionhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:12px;color:var(--accent)}#odi-reader .type{background:var(--wash);padding:2px 7px;border-radius:4px;font-size:11px;color:var(--accent)}#odi-reader h1{font-family:'Noto Serif TC',Georgia,'PMingLiU',serif;font-size:clamp(23px,3.6vw,31px);font-weight:600;line-height:1.4;letter-spacing:-.02em;margin:0 0 15px}#odi-reader .body{font-size:var(--reader-size,17px);line-height:1.95;letter-spacing:.018em;margin:0;white-space:pre-line;overflow-wrap:anywhere}#odi-reader .road{margin:19px 0 0;display:flex;gap:6px;flex-wrap:wrap;align-items:center}#odi-reader .road span{background:var(--wash);padding:6px 9px;border-radius:5px;color:var(--accent);font-size:12px}#odi-reader .road b{font-weight:400;font-size:12px;color:var(--muted)}#odi-reader .evidence{margin-top:22px;padding-top:15px;border-top:1px solid var(--rule);font-size:13px;line-height:1.65}#odi-reader .evidence summary{color:var(--accent);font-weight:650;cursor:default}#odi-reader .evidence p{margin:8px 0 0;color:var(--muted);overflow-wrap:anywhere}#odi-reader .evidence strong{color:var(--ink);font-weight:550}#odi-reader .foot{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;margin-top:15px}#odi-reader .primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}#odi-reader .done{background:var(--wash);color:var(--accent);border-color:var(--accent)}#odi-reader .note{margin:12px 0 0;color:var(--muted);font-size:12px}#odi-reader .focus .layout{grid-template-columns:minmax(0,1fr)}#odi-reader .focus .side{display:none}#odi-reader .focus .main{padding-left:20px;padding-right:20px}#odi-reader .chapterpick{display:none;flex:1;min-width:0;max-width:100%}#odi-reader .focus .chapterpick{display:block}
+@media(max-width:660px){#odi-reader .layout{grid-template-columns:minmax(0,1fr);min-height:0}#odi-reader .side{display:none}#odi-reader .chapterpick{display:block}#odi-reader .mast,#odi-reader .navrow{padding:12px 15px}#odi-reader .main{padding:18px 14px}#odi-reader .article{padding:20px 17px}#odi-reader .brand{font-size:15px}#odi-reader .progressbox{min-width:115px}#odi-reader .navrow select{min-width:130px}#odi-reader .headtools button{padding:6px 9px}#odi-reader .reading{max-width:100%}}@media(max-width:390px){#odi-reader .navrow select{flex-basis:100%}#odi-reader .progressbox{max-width:none}#odi-reader .foot button{font-size:12px;padding:8px}}@media(pointer:coarse){#odi-reader button,#odi-reader select{min-height:44px}}
+#odi-reader .quizpane{margin:20px 0;background:var(--sheet);border:1px solid var(--rule);padding:20px;border-radius:8px}#odi-reader .quizpane h2{font-size:18px;margin:0 0 12px}#odi-reader .quizpane fieldset{border:0;padding:0;margin:0 0 15px}#odi-reader .quizpane legend{font-size:15px;font-weight:600;margin-bottom:8px}#odi-reader .quizpane label{display:flex;gap:9px;align-items:center;font-size:15px;padding:7px 0}#odi-reader .quizpane .feedback{color:var(--accent);font-size:13px}#odi-reader .quizpane input{accent-color:var(--accent)}#odi-reader .navrow .overall{font-size:11px;color:var(--muted)}#odi-reader [hidden]{display:none!important}#odi-reader .shell{max-width:1180px;margin:0 auto}#odi-reader .actionrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#odi-reader .primary:focus-visible,#odi-reader button:focus-visible,#odi-reader select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}</style>
+<div class="shell" id="ordi-shell"><header class="mast"><div class="brand"><span class="mark" aria-hidden="true">R</span>論文研讀室</div><div class="headtools" aria-label="閱讀設定"><button type="button" id="ordi-smaller" aria-label="縮小字體">A−</button><button type="button" id="ordi-larger" aria-label="放大字體">A＋</button><button type="button" id="ordi-focus" aria-pressed="false">專注閱讀</button></div></header>
+<div class="navrow"><select aria-label="選擇論文" id="ordi-paper"></select><select aria-label="選擇研讀單元" class="chapterpick" id="ordi-chapter"></select><div class="progressbox"><div class="progressline"><span>本篇進度</span><span id="ordi-status">0 / 14</span></div><div class="track" role="progressbar" aria-label="已理解單元" aria-valuemin="0" aria-valuemax="14" aria-valuenow="0" id="ordi-progress"><div class="fill" id="ordi-fill"></div></div></div></div>
+<div class="layout"><nav class="side" aria-label="研讀單元"><h3 id="ordi-toc-title">本篇閱讀路徑</h3><div id="ordi-steps"></div></nav><main class="main"><div class="reading"><div class="paper-meta"><span id="ordi-author"></span><span>·</span><span id="ordi-type"></span><span>·</span><a id="ordi-doi" target="_blank" rel="noopener">原文 ↗</a></div><p class="papername" id="ordi-papername"></p><p class="english" id="ordi-eng"></p><section class="article" aria-live="polite"><div class="sectionhead"><span id="ordi-section"></span><span class="type" id="ordi-kind"></span></div><h1 id="ordi-title"></h1><p class="body" id="ordi-body"></p><div class="road" id="ordi-road"></div><details class="evidence" open><summary>原文定位與證據說明</summary><p><strong id="ordi-ref"></strong></p><p id="ordi-evidence"></p></details></section><div class="foot"><button type="button" id="ordi-prev">← 上一節</button><button type="button" id="ordi-done">標記已理解</button><button type="button" class="primary" id="ordi-next">下一節 →</button></div><div class="actionrow"><button type="button" id="ordi-review">理解驗收</button></div><p class="note" id="ordi-note"></p><section class="quizpane" id="ordi-quiz" hidden></section></div></main></div></div>
+<script>
+(()=>{const root=document.getElementById('odi-reader');const by=id=>root.querySelector('#ordi-'+id);
+const papers=[
+  {
+    "author": "Dowling et al.",
+    "year": "2014",
+    "short": "運動職業化",
+    "title": "運動管理中的職業化概念",
+    "english": "Understanding the concept of professionalisation in sport management research",
+    "doi": "https://doi.org/10.1016/j.smr.2014.02.003",
+    "type": "概念性文獻回顧",
+    "range": "pp. 520–529",
+    "summary": "這篇論文希望釐清運動職業化的定義。作者發現，許多研究使用同一個名詞，實際上卻在談不同的現象：組織管理、整體制度及職業地位。透過運動管理、社會學及管理學的既有文獻比較，作者提出三種分析類型，並指出未來研究不足之處。本文不是問卷或訪談研究；重點是建立可以用來理解不同職業化現象的分類框架。",
+    "lessons": [
+      {
+        "title": "作者想解決什麼問題？",
+        "kind": "原文整理",
+        "body": "這篇論文希望釐清運動職業化的定義。作者發現，許多研究使用同一個名詞，實際上卻在談不同的現象：組織管理、整體制度及職業地位。透過運動管理、社會學及管理學的既有文獻比較，作者提出三種分析類型，並指出未來研究不足之處。本文不是問卷或訪談研究；重點是建立可以用來理解不同職業化現象的分類框架。",
+        "ref": "Section 1，pp. 520–521；Section 4，pp. 527–528",
+        "note": "由研究背景、概念缺口、分類及結論串成整篇論文的主軸。",
+        "road": [
+          "研究缺口",
+          "文獻比較",
+          "三類職業化",
+          "概念定義"
+        ],
+        "label": "論文全貌"
+      },
+      {
+        "title": "如果臺灣飛鏢要走向職業化",
+        "kind": "假設案例",
+        "body": "假設一場由志工籌辦的飛鏢賽事逐漸擴大，開始聘請專職行銷、財務與營運人員，這是組織層級的改變。若新的賽事制度促使不同主辦方與協會共同改變，則涉及整體系統。若飛鏢選手這個職業逐漸建立明確資格、規範及社會認可，則是職業領域的變化。三個例子都可能被稱為職業化，卻不是同一個研究問題。",
+        "ref": "延伸理解：Section 2，pp. 521–525",
+        "note": "假設情境不是臺灣飛鏢產業的實證資料。",
+        "road": [
+          "組織",
+          "系統",
+          "職業"
+        ],
+        "label": "情境故事"
+      },
+      {
+        "title": "三種職業化如何區分？",
+        "kind": "原文整理",
+        "body": "組織職業化（Organisational Professionalisation）關注專業人員進入組織後的治理、結構及政策變革。系統職業化（Systemic Professionalisation）關注外部環境如何影響多個組織與整個領域。職業專業化（Occupational Professionalisation）關注一種工作取得專業地位的過程，例如專業知識、資格及倫理。這是三個可重疊的分析視角，不是必須依序發生的階段。",
+        "ref": "Section 2.1–2.3，pp. 522–525",
+        "note": "判斷關鍵：觀察的對象究竟是組織、系統還是職業領域？",
+        "road": [
+          "組織內部",
+          "跨組織環境",
+          "職業地位"
+        ],
+        "label": "專業概念"
+      },
+      {
+        "label": "治理、結構與政策",
+        "title": "組織如何改變？",
+        "kind": "原文整理",
+        "body": "以飛鏢協會聘請專職賽事主管為例，第一個問題是誰有決策權（治理 Governance），第二個是職務分工和規章是否改變（結構 Structure），第三個是政策目標如何設定（Policy-making）。Kikulis 等人提出七個觀察維度：分工、標準化、集權、導向、業務範疇、組織原則、效能標準；並以 Kitchen Table、Boardroom、Executive Office 區分組織原型。Thibault 等人的縱貫研究發現分工與標準化受專職人員持續影響，集權改變較短暫。",
+        "ref": "§2.1.1–2.1.3，pp.522–523",
+        "note": "三種原型非固定進程，且文獻中志工與受薪人員的權力差距不必然導致衝突。",
+        "road": [
+          "治理",
+          "結構",
+          "政策"
+        ]
+      },
+      {
+        "label": "系統職業化",
+        "title": "外部制度如何影響多個組織？",
+        "kind": "原文整理",
+        "body": "想像國家推行新的排名及賽事資格，促使各協會與主辦方調整規則。這不是單一組織的人事問題，而是外部影響與組織領域變革。O’Brien 與 Slack（2003、2004）以橄欖球制度轉向職業化為例；Slack 與 Hinings（1987）研究加拿大政府四年規劃計畫如何影響多個全國性運動組織。作者由這些共同特徵歸納出 systemic professionalisation，分析單位超越單一組織。",
+        "ref": "§2.2，pp.523–524",
+        "note": "飛鏢排名是類比；引用文獻並非臺灣飛鏢經驗資料。",
+        "road": [
+          "外部壓力",
+          "多組織",
+          "制度變遷"
+        ]
+      },
+      {
+        "label": "職業專業化",
+        "title": "一種工作如何獲得專業地位？",
+        "kind": "原文整理",
+        "body": "職業專業化是某項工作取得專業地位的過程，並不只表示領薪水。社會學的特質典範（Trait Paradigm）關心專門技能、資格、倫理、排他性、專業關係；過程典範（Processual Paradigm）則追問這些特徵如何歷史性地形成。Vollmer 與 Mills 區分 profession 的理想型與 professionalisation 的動態過程，Abbott 關心職業控制的形成。作者以運動管理教育、學會等發展說明應進一步研究相關職業。",
+        "ref": "§2.3，pp.524–525",
+        "note": "原文重點是運動管理職業，不是直接測量飛鏢選手專業性。",
+        "road": [
+          "專業特徵",
+          "形成過程",
+          "職業地位"
+        ]
+      },
+      {
+        "title": "作者從哪裡取得資料？",
+        "kind": "方法與證據",
+        "body": "本文以既有的運動管理、社會學及管理學文獻作為資料，而非自行訪談或問卷調查。作者明確表示回顧不追求完全窮盡，且主要關注業餘與非營利運動。文中沒有提供完整的資料庫、搜尋關鍵字、納入排除程序及文獻數量統計，因此讀者不能將它當成可完全重複執行的系統性文獻回顧，也不能從本文算出各類研究的精確比例。",
+        "ref": "Section 2 前言，pp. 521–522",
+        "note": "原文有說明：來源領域與範圍。未完整說明：搜尋與篩選細節。",
+        "road": [
+          "既有文獻",
+          "研究範圍",
+          "方法透明度"
+        ],
+        "label": "資料蒐集"
+      },
+      {
+        "title": "為什麼引用這些學者？",
+        "kind": "引用追溯",
+        "body": "Kikulis et al.（1992）提供七項組織變革分析維度與三種組織原型，支援組織職業化的分類。Thibault et al.（1991）觀察六個加拿大省級運動組織，透過縱貫研究說明專業人員對分工與標準化的影響。O’Brien 與 Slack（2003、2004）的橄欖球研究支持系統層級的分析。Vollmer 與 Mills（1966）及 Abbott（1991）協助釐清職業專業化的概念與發展過程。",
+        "ref": "Section 2.1–2.3，pp. 522–525",
+        "note": "目前依據 Dowling 對上述研究的引述整理；原始被引論文尚未逐篇核對。",
+        "road": [
+          "概念定義",
+          "分析架構",
+          "實證證據"
+        ],
+        "label": "引用追溯"
+      },
+      {
+        "title": "文獻如何變成分類？",
+        "kind": "方法與證據",
+        "body": "作者比較既有研究中「職業化」一詞實際所指的現象。若研究的是專業人員對單一運動組織的影響，可歸入組織職業化；若研究跨組織的制度或外部環境變化，則可歸入系統職業化；若著重職業地位的形成，則可歸入職業專業化。這裡的分析方法是依照原文重建的概念比較與綜整邏輯，不表示作者使用了正式統計或質性編碼程序。",
+        "ref": "Section 2，pp. 521–525",
+        "note": "文獻比較提供分類基礎；原文未報告正式編碼程序。",
+        "road": [
+          "比較分析單位",
+          "歸納共通特徵",
+          "概念分類"
+        ],
+        "label": "資料分析"
+      },
+      {
+        "label": "研究缺口",
+        "title": "三種分類還缺少什麼？",
+        "kind": "原文整理",
+        "body": "作者指出 2014 年多數研究集中在組織職業化，仍需探討地方與國家組織間的關係、治理如何跨層級影響、不同國家與產業的系統比較，以及運動管理職業的專業特徵與發展歷史。組織專業化不必然向基層擴散，系統職業化也不宜假定所有國家都相同。對飛鏢而言，可以從組織、產業及職涯三者相互影響提出問題，但研究必須另蒐集證據。",
+        "ref": "§3.1–3.3，pp.525–527",
+        "note": "研究缺口是作者當時的判斷，不能直接當成當代研究缺口。",
+        "road": [
+          "組織間關係",
+          "跨系統比較",
+          "職業特徵"
+        ]
+      },
+      {
+        "title": "哪些結論有證據支持？",
+        "kind": "結論與證據",
+        "body": "作者的文獻比較支持一個核心觀察：不同學者使用職業化一詞時，研究的對象與變革現象未必相同。因此提出組織、系統與職業三種分類，並將運動職業化界定為運動組織、系統及運動相關職業由志工主導走向更多企業化特徵的過程。這些結論屬於概念性綜整，不是統計模型的驗證結果，亦未證明三類職業化之間的因果關係。",
+        "ref": "Section 4，pp. 527–528",
+        "note": "有支持：概念區分與廣義定義。未驗證：因果關係及績效效果。",
+        "road": [
+          "文獻差異",
+          "分類",
+          "更廣泛定義"
+        ],
+        "label": "證據與結論"
+      },
+      {
+        "title": "這篇論文不能告訴我們什麼？",
+        "kind": "批判性分析",
+        "body": "作者承認文獻回顧並非全面窮盡，主要研究業餘及非營利運動，且三類分類存在重疊。因此本文不足以精確衡量職業化程度，也不能直接推論所有職業聯盟的發展路徑。作者在 2014 年指出系統與職業層級的研究相對不足，但若要主張今天仍存在相同缺口，必須另外查證更新的文獻。",
+        "ref": "Sections 2–4，pp. 521–528",
+        "note": "區分原文自述限制與我們對方法、適用性的評估。",
+        "road": [
+          "範圍",
+          "方法",
+          "時間適用性"
+        ],
+        "label": "批判與限制"
+      },
+      {
+        "title": "把整篇論文重新串起來",
+        "kind": "整合回顧",
+        "body": "研究從一個概念問題出發：運動職業化經常被使用，但不同研究的定義與分析單位不一致。作者藉由跨領域文獻比較，將相關研究整理成三類，接著在第三節指出各領域的知識缺口，以及跨層級、跨系統研究的可能性。第四節提出包容三個分析層級的定義。整篇論文的貢獻在於釐清我們應該研究哪一種職業化，而不是提出一套經過實證驗證的職業化成功公式。",
+        "ref": "Sections 1–4，pp. 520–528",
+        "note": "能說明這條論證路徑，才表示理解了論文的全貌。",
+        "road": [
+          "背景",
+          "缺口",
+          "分類",
+          "研究展望",
+          "定義"
+        ],
+        "label": "重新整合"
+      },
+      {
+        "title": "它如何幫助臺灣飛鏢專題？",
+        "kind": "研究應用推論",
+        "body": "對你的選手品牌行銷與商業贊助專題而言，Dowling 可作為產業與職涯發展的宏觀背景。研究可觀察賽事營運制度、整體產業環境以及選手的專業發展，但不必把三種類型直接設為品牌或贊助的主要變數。後續應由運動價值架構、選手品牌與贊助研究補足核心解釋，再透過適當的訪談或個案研究蒐集臺灣飛鏢的實際證據。",
+        "ref": "研究設計建議；理論依據 Dowling et al.（2014）",
+        "note": "這是專題應用建議，而非 Dowling 已驗證的品牌行銷模型。",
+        "road": [
+          "產業背景",
+          "品牌與贊助",
+          "實際研究"
+        ],
+        "label": "專題應用"
+      }
+    ]
+  },
+  {
+    "author": "Davis",
+    "year": "2024",
+    "short": "PDC 轉型",
+    "title": "PDC 職業飛鏢的快速轉型",
+    "english": "Stand up if you love the darts! – Understanding the key catalysts responsible for the rapid transformation of PDC darts during the 2000s",
+    "doi": "https://doi.org/10.1080/17460263.2023.2175029",
+    "type": "歷史個案研究",
+    "range": "pp. 1–28",
+    "summary": "作者研究 PDC 如何在 2000 年代快速轉型，並在後來成為職業飛鏢的重要組織。論文以飛鏢選手、媒體人士及治理相關人士的半結構式訪談和歷史檔案資料作為基礎，探討背後的重要催化因素。閱讀這篇時，我們將把制度、賽事發展及商業變革連結到 Dowling 的職業化分類，但不預先假定兩篇論文已經驗證彼此的因果關係。",
+    "lessons": [
+      {
+        "label": "論文全貌",
+        "title": "PDC 為何成為主導賽事？",
+        "kind": "原文整理",
+        "body": "Davis 關心 2000 年代 PDC 如何從與 BDO 並列的職業飛鏢組織，快速轉型為後來的主要職業巡迴賽。作者以時間順序整理 1990 年代分裂、Barry Hearn 的管理與媒體策略、Phil Taylor 的表現、2007 年世錦賽決賽、Premier League 擴張、Matt Porter 上任及 BDO 收購未果。文章想找出重要的轉型催化因素，而非計算每個因素的因果效果。",
+        "ref": "Introduction pp.1–3；Conclusion pp.19–21",
+        "note": "2023 年先線上發表，2024 年為期刊卷期年份。",
+        "road": [
+          "歷史背景",
+          "催化因素",
+          "產業轉型"
+        ]
+      },
+      {
+        "label": "情境故事",
+        "title": "只有高手，賽事就能成功嗎？",
+        "kind": "假設案例",
+        "body": "假設你經營一場飛鏢公開賽，雖有頂尖選手，但缺少穩定轉播、贊助與觀眾，營運規模很難擴大。若新經營者能把轉播權及賽事包裝帶到新市場，明星選手與精彩競爭吸引觀眾，營運團隊又能將單次關注轉化成常態賽事，就可能形成互相支持的發展機制。這個案例幫助理解 Davis 如何分析不同催化因素的累積作用，不表示任何賽事照做一定成功。",
+        "ref": "延伸：pp.5–19",
+        "note": "假設案例，現象與原文證據必須分開。",
+        "road": [
+          "競技內容",
+          "媒體曝光",
+          "營運擴張"
+        ]
+      },
+      {
+        "label": "研究方法",
+        "title": "作者如何找出歷史轉型原因？",
+        "kind": "方法與證據",
+        "body": "本文採歷史取向的質性個案分析，以 PDC 為研究對象，依 1990 至 2000 年代事件順序敘事。Campbell（2004）提供辨識制度變革面向及時間範圍的觀點，Parker 與 Grandy 將變革視為組織持續過程。作者將訪談及檔案資料放回歷史脈絡，尋找哪些人員、決策與事件促成 PDC 發展；未呈現正式統計因果模型，也不是代表性抽樣。",
+        "ref": "Introduction pp.2–3；pp.17–21",
+        "note": "未見獨立方法章列完整訪談總數或系統編碼細節，不自行推算。",
+        "road": [
+          "時間範圍",
+          "歷史資料",
+          "轉型機制"
+        ]
+      },
+      {
+        "label": "資料蒐集",
+        "title": "研究依據來自哪裡？",
+        "kind": "方法與證據",
+        "body": "Davis 使用半結構式訪談（Semi-structured Interviews）及檔案資訊（Archival Information）。受訪者包括 PDC 前任與現任管理相關人士、職業選手、媒體評論者等，部分材料源於作者先前有關 PDC 球迷文化的博士研究。註釋記錄訪談人物、日期、地點，以及新聞、書籍、組織網站、賽事資訊等。多種來源可相互佐證，但回憶和產業內部人的立場可能影響敘述。",
+        "ref": "pp.3,5–19；Notes pp.21–27",
+        "note": "資料以 PDC 相關人士為主，不能宣稱完整還原 BDO 的觀點。",
+        "road": [
+          "訪談",
+          "檔案",
+          "交叉比較"
+        ]
+      },
+      {
+        "label": "歷史背景",
+        "title": "BDO 與 PDC 的分裂為何重要？",
+        "kind": "原文整理",
+        "body": "過去飛鏢主要在英國酒吧與社交俱樂部發展，電視轉播及 BDO 的建立推進競技化。1992 年部分選手及管理者另組 WDC，與 BDO 的爭議在 1997 年達成法院協議後，兩個主要組織獲得承認，WDC 改名 PDC。這個背景說明 PDC 的發展並非從零開始，而是承接選手、媒體與組織資源。兩家組織一度被視為同等重要，構成日後轉型的比較背景。",
+        "ref": "pp.1–5",
+        "note": "歷史脈絡是催化因素出現的前提，而非單一變革因素。",
+        "road": [
+          "傳統飛鏢",
+          "組織分裂",
+          "競爭格局"
+        ]
+      },
+      {
+        "label": "制度創業",
+        "title": "Barry Hearn 如何改變 PDC？",
+        "kind": "原文整理",
+        "body": "Hearn 於 2001 年接任 PDC 主席，運用 Matchroom 既有體育與媒體關係，把飛鏢納入國際轉播合作，並依觀眾收視表現尋找新賽事市場。作者引用 Maguire 等人的制度創業（Institutional Entrepreneurship）與 Washington、Patterson 的相關研究，解釋擁有資源及網絡的行動者如何調整制度。受訪管理者與媒體人物指出 Hearn 的廣播經驗是主要催化因素。",
+        "ref": "pp.5–10；pp.17–18",
+        "note": "訪談支持歷史機制，並非從實驗估計 Hearn 的獨立效果。",
+        "road": [
+          "媒體人脈",
+          "轉播市場",
+          "賽事機會"
+        ]
+      },
+      {
+        "label": "明星與競爭",
+        "title": "Phil Taylor 的作用是什麼？",
+        "kind": "原文整理",
+        "body": "Taylor 的長期優異成績為 PDC 提供具辨識度的競技人物，使其他高手與其競爭，提升賽事吸引力。作者援引選手及評論者的訪談與競賽紀錄，說明 Taylor 的象徵性與競技影響力，亦指出早期 PDC 頂尖選手競爭深度不及 BDO 的觀感。明星能帶來關注，但仍需要轉播、賽事制度與充足競爭對手共同運作；不能由此推論只有明星就能成功。",
+        "ref": "pp.10–12；p.18",
+        "note": "選手表現及品牌象徵可作為案例分析切入點。",
+        "road": [
+          "明星辨識",
+          "競爭品質",
+          "媒體內容"
+        ]
+      },
+      {
+        "label": "轉折事件",
+        "title": "2007 年決賽為何重要？",
+        "kind": "原文整理",
+        "body": "Raymond van Barneveld 於 2006 年加入 PDC，隔年與 Taylor 在世錦賽決賽競爭到最後階段並獲勝。作者把這場比賽視為重要轉折，因為它展現頂尖選手之間的競爭內容並吸引媒體、觀眾和贊助關注。訪談、競賽紀錄與當時收視資料共同支援其歷史解讀。這場賽事是後續發展的催化事件之一，並非研究已驗證的唯一成長原因。",
+        "ref": "pp.12–14；p.18",
+        "note": "關注事件如何與既有媒體及組織能力結合。",
+        "road": [
+          "競技高潮",
+          "媒體關注",
+          "發展機會"
+        ]
+      },
+      {
+        "label": "營運擴張",
+        "title": "如何讓觀眾不只一年看一次？",
+        "kind": "原文整理",
+        "body": "PDC Premier League 於 2005 年開始，之後透過較固定的轉播安排、場館擴張及巡迴活動創造持續曝光。Matt Porter 於 2008 年出任行政總裁，與 Hearn 等團隊推動賽事及商業發展。作者也分析 PDC 於 2009 年對 BDO 的收購提議失敗，以及兩者發展差異。這些事件顯示競技熱度必須透過組織營運及轉播能力才能轉為持續性賽事。",
+        "ref": "pp.14–17",
+        "note": "作者描述歷史發展，未比較所有可替代商業策略。",
+        "road": [
+          "賽事產品",
+          "常態轉播",
+          "營運擴張"
+        ]
+      },
+      {
+        "label": "證據與結論",
+        "title": "從資料可以得到什麼？",
+        "kind": "結論與證據",
+        "body": "文章把制度創業者 Hearn、Taylor 等選手、2007 年決賽、Premier League、媒體評論者及管理團隊放在同一段歷史變革中，理解 PDC 的快速擴張。作者以受訪者對媒體經驗的共識、歷史賽事資料與組織發展紀錄支持這套解讀。與 Dowling 的分類對照，可看見組織職業化與系統變動相互影響，但兩篇未共同驗證此因果鏈。",
+        "ref": "pp.17–21",
+        "note": "歷史解釋不能當作已量化的影響係數。",
+        "road": [
+          "多項催化因素",
+          "共同轉型",
+          "研究結論"
+        ]
+      },
+      {
+        "label": "限制與應用",
+        "title": "臺灣能直接複製 PDC 嗎？",
+        "kind": "研究應用推論",
+        "body": "不能直接複製。作者指出資料偏向 PDC 內部人、歷史人物及部分檔案來源，若能加上 BDO、WDF 觀點會更平衡，並建議繼續研究球迷、行銷、女性及管理策略。臺灣案例可借鏡媒體管道、明星敘事、常態賽事與贊助合作四項觀察方向，再透過本地資料查證市場、資源與制度條件是否相似。此為分析比較的參考，而非 PDC 成功模式直接移植。",
+        "ref": "Conclusion pp.19–21",
+        "note": "應用建議是本研讀網站推論；不宣稱原文檢驗臺灣。",
+        "road": [
+          "比較案例",
+          "可移植條件",
+          "本地證據"
+        ]
+      }
+    ]
+  },
+  {
+    "author": "Woratschek et al.",
+    "year": "2014",
+    "short": "運動價值架構",
+    "title": "運動價值架構（SVF）",
+    "english": "The sport value framework – a new fundamental logic for analyses in sport management",
+    "doi": "https://doi.org/10.1080/16184742.2013.865776",
+    "type": "概念性理論建構",
+    "range": "期刊 pp. 6–24；定位採接受稿 PDF 頁碼",
+    "summary": "作者認為傳統運動經濟及管理模型無法充分解釋某些運動產業現象，因此透過既有文獻的批判性回顧與服務主導邏輯，提出運動價值架構。論文建立十項基礎前提和三個分析層級，幫助理解選手、觀眾、賽事及其他參與者如何共同創造價值。閱讀時將區分作者的理論主張和經過實證檢驗的研究結果。",
+    "lessons": [
+      {
+        "label": "論文全貌",
+        "title": "價值為什麼不是賣票就完成？",
+        "kind": "原文整理",
+        "body": "Woratschek、Horbel 與 Popp 認為傳統運動經濟思維將企業視為價值生產者、觀眾視為消費者，難以完整解釋運動合作及現場體驗。他們比較商品主導邏輯（GDL）與服務主導邏輯（SDL），再依運動特性提出運動價值架構（SVF）。架構包含十項基礎前提與三個分析層級，旨在理解價值如何由多方共同創造。",
+        "ref": "§1、§6；PDF pp.4–5,24–26",
+        "note": "此為作者接受稿，定位採 PDF 頁碼，與期刊 pp.6–24 不可直接混同。",
+        "road": [
+          "傳統思維",
+          "SDL",
+          "SVF",
+          "研究應用"
+        ]
+      },
+      {
+        "label": "情境故事",
+        "title": "同一場飛鏢賽為何有人覺得更有價值？",
+        "kind": "假設案例",
+        "body": "兩位觀眾購買相同的飛鏢決賽門票，一人和朋友一起歡呼、理解比賽規則，也欣賞選手的表現；另一人不熟悉規則，獨自坐在安靜區域。雖然主辦方交付相同門票，兩人的體驗與認知價值可能不同。SVF 認為價值不是主辦方單方面交付的成品，觀眾結合自身知識、社群和其他資源，與其他參與者共同形成體驗。",
+        "ref": "§4–5，PDF pp.11–15",
+        "note": "此為說明理論的假設案例，不是原文觀察資料。",
+        "road": [
+          "門票",
+          "資源整合",
+          "體驗價值"
+        ]
+      },
+      {
+        "label": "理論比較",
+        "title": "商品主導與服務主導有何差異？",
+        "kind": "原文整理",
+        "body": "GDL（Goods-Dominant Logic）重視生產者把投入轉成產品，再透過市場交換讓消費者取得價值。作者認為這種思維難解釋運動的共同生產、競合及球迷參與。SDL（Service-Dominant Logic）則將服務理解為運用能力使他方受益；產品是提供服務的載體，知識、技能等能動資源（Operant Resources）更重要。價值由受益者在實際使用中判斷，而不是商品一完成就固定。",
+        "ref": "§2–4，PDF pp.5–13",
+        "note": "SDL 並非否定產品交易，而是重新理解交易與價值。",
+        "road": [
+          "GDL",
+          "交換價值；SDL",
+          "共同創造"
+        ]
+      },
+      {
+        "label": "文獻回顧",
+        "title": "作者如何找到現有理論的不足？",
+        "kind": "方法與證據",
+        "body": "作者檢視運動經濟和管理的既有理論，例如價值鏈、運動活動模型、消費者行為及服務品質研究，指出它們能解釋組織或個別消費者問題，卻不一定涵蓋多方共同創造價值的網絡。Stabell 與 Fjeldstad（1998）的價值配置觀點提供超越單線生產的思考。作者並非排除全部傳統理論，而是指出研究視角不足之處。",
+        "ref": "§3，PDF pp.6–11",
+        "note": "概念性回顧未報告系統搜尋與納入排除統計。",
+        "road": [
+          "傳統模型",
+          "辨識限制",
+          "新理論視角"
+        ]
+      },
+      {
+        "label": "資料與方法",
+        "title": "十項前提如何推導出來？",
+        "kind": "方法與證據",
+        "body": "本文是概念性研究（Conceptual Research），以既有運動管理研究的批判性回顧及 Vargo、Lusch 的服務主導邏輯為主要理論來源，再把競合、志工、球迷忠誠與營利／非營利共存等運動特性納入。作者透過比較、概念推導與運動情境說明建立十項基礎前提（Foundational Premises），並非使用訪談樣本或因子分析找出十個變數。",
+        "ref": "摘要 PDF p.3；§1–5 PDF pp.4–23",
+        "note": "沒有實證樣本或統計驗證；前提是理論主張。",
+        "road": [
+          "既有文獻",
+          "SDL",
+          "運動特性",
+          "十項前提"
+        ]
+      },
+      {
+        "label": "前提 1–3",
+        "title": "運動活動是價值創造的起點",
+        "kind": "原文整理",
+        "body": "FP1：運動活動是運動管理核心。FP2：服務是交換基礎，例如選手使用技能替觀眾提供欣賞競技的機會。FP3：運動產品及服務是承載服務的工具，例如門票只提供進場權利，而非保證體驗。三項前提共同改變研究起點：不是先問商品賣多少，而是先問參與者透過哪些活動與能力相互提供服務，並形成價值創造條件。",
+        "ref": "§5，PDF pp.14–15",
+        "note": "飛鏢門票為本研讀案例；前提內容源於原文。",
+        "road": [
+          "運動",
+          "服務",
+          "載體"
+        ]
+      },
+      {
+        "label": "前提 4–7",
+        "title": "誰可以創造價值？",
+        "kind": "原文整理",
+        "body": "FP4：企業與顧客只能提出價值主張，不能保證別人感受到價值。FP5：運動企業主要藉由配置價值網絡提出價值主張。FP6：運動消費者主要結合社群資源共同創造價值。FP7：價值由企業、顧客及其他利害關係人共同創造。飛鏢賽事中，主辦方提供平台，選手提供競技，觀眾形成氣氛，贊助商提供資源，彼此作用才能產生體驗。",
+        "ref": "§5，PDF pp.16–21",
+        "note": "前提並非以問卷驗證的四項因素。",
+        "road": [
+          "價值主張",
+          "網絡",
+          "社群",
+          "共創"
+        ]
+      },
+      {
+        "label": "前提 8–10",
+        "title": "為何價值因人因地而異？",
+        "kind": "原文整理",
+        "body": "FP8：共同創造的價值是使用中的價值（Value-in-use），當受益者參與或運用資源時形成。FP9：價值同時存在於特定情境（Value-in-context），同一賽事對不同觀眾具有不同意義。FP10：企業、顧客及其他利害關係人整合各自網絡的資源，共同創造價值。例如選手品牌合作中的粉絲、器材商、媒體及競賽規則，會影響合作的實際結果。",
+        "ref": "§5，PDF pp.22–23",
+        "note": "此為理論推導，不是量化證明不同情境的效應。",
+        "road": [
+          "使用",
+          "情境",
+          "資源網絡"
+        ]
+      },
+      {
+        "label": "分析層級",
+        "title": "單一選手、合作關係與完整網絡",
+        "kind": "原文整理",
+        "body": "SVF 提出三個分析層級。Intra-level 聚焦單一行動者，如選手自身品牌策略；Micro-level 聚焦雙方或少數行動者的關係，如選手與贊助商；Meso-level 研究完整價值共創網絡，如賽事、觀眾、選手、品牌及媒體。選擇層級取決於研究問題，仍要考慮與其他層級的連結。這套層級描述價值創造，不能與 Dowling 的職業化分類直接視為相同。",
+        "ref": "§5–6，PDF pp.15–26",
+        "note": "作者特意採 meso-level，不使用指涉整體經濟的 macro-level。",
+        "road": [
+          "單一行動者",
+          "關係",
+          "整體網絡"
+        ]
+      },
+      {
+        "label": "引用與結論",
+        "title": "理論有何貢獻與限制？",
+        "kind": "結論與證據",
+        "body": "Vargo 與 Lusch（2004、2008、2011）是 SDL 核心理論來源；Ferrand 等人的奧運網絡研究以及既有球迷與服務品質文獻用來說明合作與共創。作者結論是把運動活動視為價值共創平台，可重新解讀既有研究，並提醒管理者無法完全控制價值。未來需研究粉絲群體、品牌聯盟、非消費者與服務品質量測。本文未驗證 SVF 所提出的前提，也不代表已證明所有品牌共創策略有效。",
+        "ref": "§4–6，PDF pp.11–26",
+        "note": "引用功能是理論來源、案例佐證及研究缺口，而非新增原始資料。",
+        "road": [
+          "SDL",
+          "SVF",
+          "新的研究問題"
+        ]
+      },
+      {
+        "label": "專題應用",
+        "title": "選手與贊助商如何共同創造價值？",
+        "kind": "研究應用推論",
+        "body": "以飛鏢選手和器材品牌為例，選手帶來競技技能、真實使用經驗及粉絲互動，企業提供設備、資金或媒體資源，賽事平台提供接觸受眾的機會。可運用 SVF 設計訪談問題：雙方各提出何種價值主張？哪些第三方參與？價值如何在不同情境中被感受？這樣能超越單純計算 Logo 曝光次數，但實際合作效果仍需要企業與選手雙方資料驗證。",
+        "ref": "應用依據 §5–6，PDF pp.13–26",
+        "note": "為專題推論，非原文直接研究飛鏢贊助。",
+        "road": [
+          "雙方資源",
+          "價值主張",
+          "共同受益"
+        ]
+      }
+    ]
+  },
+  {
+    "author": "Eisenhardt",
+    "year": "1989",
+    "short": "個案研究方法",
+    "title": "從個案研究建構理論",
+    "english": "Building Theories from Case Study Research",
+    "doi": "https://www.jstor.org/stable/258557",
+    "type": "研究方法論",
+    "range": "pp. 532–550",
+    "summary": "這篇方法論文章描述如何從個案研究建立理論，包括確認研究問題、選擇個案、蒐集與分析資料，以及從實際證據逐步形成可檢驗的理論。它不是為飛鏢產業設計的研究，但可以幫助我們理解如何進行個案選擇、個案內分析、跨個案比較與理論整合，避免僅憑少數訪談便提出缺乏證據的結論。",
+    "lessons": [
+      {
+        "label": "論文全貌",
+        "title": "如何從個案資料發展理論？",
+        "kind": "原文整理",
+        "body": "Eisenhardt 研究的不是特定運動產業，而是從個案研究建構理論的方法。她整合過去方法論與實際研究案例，提出由研究問題、選案、工具設計、進入現場、資料分析、形成命題、對照文獻到結束研究的八階段流程。整套流程允許研究者在資料與理論間反覆修正，尤其適合對既有理論不足的新問題進行探索。",
+        "ref": "pp.532–535；Table 1 p.533",
+        "note": "方法論文章，並無本文自行訪談的單一樣本。",
+        "road": [
+          "研究問題",
+          "選案",
+          "資料",
+          "理論"
+        ]
+      },
+      {
+        "label": "情境故事",
+        "title": "如何研究飛鏢選手取得贊助？",
+        "kind": "假設案例",
+        "body": "假設你從訪談發現有些高排名選手缺少贊助，有些競技排名較低的選手卻有穩定合作。先不要假定原因是粉絲數，而是比較他們的資格、內容製作、品牌契合、企業需求及賽事環境，再尋找能解釋差異的規律。若後續發現地方企業更重視社群互動，便可加入不同企業進一步比較。這即是從實際個案資料逐步建構解釋，而不是先宣布某種理論已成立。",
+        "ref": "延伸：Table 1 p.533；pp.536–545",
+        "note": "假設案例，未實際採樣或訪談。",
+        "road": [
+          "觀察差異",
+          "形成問題",
+          "追尋規律"
+        ]
+      },
+      {
+        "label": "研究起點",
+        "title": "為什麼不要太早鎖定假設？",
+        "kind": "方法與證據",
+        "body": "Getting Started 要先界定研究問題，使資料蒐集有方向。可以先列可能有用的構念（Construct），例如品牌契合或合作資源，但不能保證它們會出現在最終理論中，也不宜預先決定假設與關係。若研究者只想證明粉絲數決定贊助，就可能忽略其他因素。這個階段要在有焦點與保留理論彈性間取得平衡，設定能被修正的研究問題。",
+        "ref": "Getting Started，p.536",
+        "note": "與量化假設驗證不同；初步構念不是既定答案。",
+        "road": [
+          "問題",
+          "暫定構念",
+          "保留彈性"
+        ]
+      },
+      {
+        "label": "個案選擇",
+        "title": "為何不是隨機找幾位選手？",
+        "kind": "方法與證據",
+        "body": "Selecting Cases 強調研究母群體（Population）與理論抽樣（Theoretical Sampling）。先界定欲研究的對象，例如臺灣個人競技選手的商業贊助關係；接著挑選能夠重現、對比或擴展新興理論的案例，如成功與未成功的贊助合作，而非以樣本代表整體人口比例為目標。Pettigrew 的 Warwick 研究以不同市場中的成功及失敗企業做比較，說明對照案例如何凸顯機制。",
+        "ref": "pp.536–537",
+        "note": "理論抽樣不等於隨意便利抽樣；選案理由須可追溯。",
+        "road": [
+          "母群體",
+          "理論抽樣",
+          "重現與對照"
+        ]
+      },
+      {
+        "label": "資料蒐集",
+        "title": "什麼是三角檢證？",
+        "kind": "方法與證據",
+        "body": "Crafting Instruments and Protocols 建議組合多種資料，如訪談、情境觀察、文件紀錄與量化數據。若選手說品牌合作成效好，還可以訪談贊助商並查看活動紀錄，而非只採單方說法。Jick（1979）的三角檢證（Triangulation）提供多來源核對概念；不同研究者也能從不同角度檢視資料。個案研究可以同時包含質性與量化資料，不等於只有訪談。",
+        "ref": "pp.537–538",
+        "note": "資料來源矛盾時應保留並查明，而不是只選支持主張的證據。",
+        "road": [
+          "訪談",
+          "文件",
+          "觀察",
+          "相互核對"
+        ]
+      },
+      {
+        "label": "進入現場",
+        "title": "如何邊研究邊調整？",
+        "kind": "方法與證據",
+        "body": "Entering the Field 鼓勵資料蒐集與分析重疊進行，透過田野筆記記錄觀察、初步想法與待追問事項，並依新發現調整資料來源。例如訪談發現贊助實際執行由賽事主辦人協調，可在研究目的允許且倫理規範符合的情況下加入相關受訪者。作者認為這種彈性適合建構理論，但必須記錄變更原因，避免只挑符合預期的資料。",
+        "ref": "pp.538–539",
+        "note": "彈性蒐集不是任意變更研究標準。",
+        "road": [
+          "田野筆記",
+          "初步分析",
+          "追問"
+        ]
+      },
+      {
+        "label": "資料分析",
+        "title": "個案內與跨個案比較有何差異？",
+        "kind": "方法與證據",
+        "body": "Within-case Analysis 先深入理解單一個案，整理背景、事件、合作過程與結果。Cross-case Pattern Search 再將案例以相同構面比較，找出同類中的相似與不同類之間的差異。Eisenhardt 建議利用分類、配對比較、不同資料來源等方式挑戰第一印象。若品牌契合在不同贊助案例都出現，再追問其作用及例外，而不是只看某位成功選手的故事。",
+        "ref": "pp.539–541",
+        "note": "比較矩陣應附原始證據或定位，避免主觀歸類。",
+        "road": [
+          "個案內分析",
+          "跨案例矩陣",
+          "模式"
+        ]
+      },
+      {
+        "label": "形成命題",
+        "title": "從資料到構念與關聯",
+        "kind": "方法與證據",
+        "body": "Shaping Hypotheses 以逐步整理證據確認構念的定義與可觀察指標，並檢查各個案是否有相同或相反的關聯。作者強調複製邏輯（Replication Logic），即用其他案例驗證、修正或擴展模式，而非用小樣本計算代表性。若品牌契合與續約常同時出現，仍要搜尋為什麼、是否存在反例及替代解釋，例如資金不足或制度限制。",
+        "ref": "pp.541–544",
+        "note": "形成的命題仍需後續研究驗證，不能當成已確定的因果結論。",
+        "road": [
+          "構念證據",
+          "跨案重現",
+          "解釋關聯"
+        ]
+      },
+      {
+        "label": "整合文獻",
+        "title": "為何形成初步理論後還要讀文獻？",
+        "kind": "方法與證據",
+        "body": "Enfolding Literature 指將新興理論與相似及相衝突的既有文獻比較。相似研究可增強概念清晰度和外推可能性；衝突文獻促使研究者重新檢查邊界、前提及替代解釋。作者引用 Glaser 與 Strauss 的理論抽樣、Yin 的個案設計及複製邏輯、Miles 與 Huberman 的證據表格工具，整合出較完整的理論建構流程。不是只找支持自己觀點的文獻。",
+        "ref": "pp.544–546",
+        "note": "文獻的作用是挑戰和提高理論解釋力，而非事後裝飾。",
+        "road": [
+          "相似文獻",
+          "相反文獻",
+          "修正理論"
+        ]
+      },
+      {
+        "label": "結束與評估",
+        "title": "何時才算研究做完？",
+        "kind": "方法與證據",
+        "body": "Reaching Closure 的理想依據是理論飽和（Theoretical Saturation），即再加入個案或反覆分析時，增加的新知已非常有限。作者說 4–10 個案通常可運作，但不是普遍強制樣本規則，實際亦受資源、研究問題限制。評估理論應看是否簡約、可檢驗、邏輯一致，研究者有無充分展示資料並排除其他解釋。資料過多可能導致理論複雜，資料太少也可能不足以支持。",
+        "ref": "pp.545–549",
+        "note": "飽和須有紀錄；不能以達到某個固定人數宣稱飽和。",
+        "road": [
+          "新知減少",
+          "飽和",
+          "理論與證據評估"
+        ]
+      },
+      {
+        "label": "專題應用",
+        "title": "如何設計跨運動個案研究？",
+        "kind": "研究應用推論",
+        "body": "可先界定案例單位為選手贊助合作，依制度、曝光程度及合作成熟度選擇案例。高爾夫、網球與飛鏢可以作為比較背景，但不能因運動不同就假定差異由運動類型造成。每案建立文件、訪談及觀察紀錄，再用共同構面比較相似和反例，形成待驗證機制。Eisenhardt 適合作為研究設計與分析流程依據，而不是提供品牌行銷內容或商業績效本身。",
+        "ref": "應用依據 Table 1 p.533；pp.536–549",
+        "note": "實際樣本、審查與分析程序仍須依研究問題決定。",
+        "road": [
+          "選案",
+          "蒐證",
+          "矩陣",
+          "待驗證命題"
+        ]
+      }
+    ]
+  },
+  {
+    "author": "Manoli & Doyle",
+    "year": "2025",
+    "short": "選手品牌建構",
+    "title": "運動選手品牌的建立過程",
+    "english": "Insights from the inside: marketing agency practitioners’ perspectives on developing athlete brands",
+    "doi": "https://doi.org/10.1108/IJSMS-10-2024-0270",
+    "type": "質性訪談",
+    "range": "pp. 100–116",
+    "summary": "這篇研究從行銷代理商從業者的角度探討運動選手品牌是如何建立的。作者訪談來自 16 間英國行銷與公關代理商的 28 位從業者，歸納出三步驟的品牌共同創造過程：品牌腦力激盪、品牌支柱建立及品牌訓練。研讀時將區分品牌建立過程本身，以及這套過程是否能適用於臺灣飛鏢選手。",
+    "lessons": [
+      {
+        "label": "論文全貌",
+        "title": "品牌不是只有戰績與社群內容嗎？",
+        "kind": "原文整理",
+        "body": "Manoli 與 Doyle 探討行銷代理商實務工作者（MAPs）如何協助運動選手建立品牌。過去研究常分析顧客如何看待選手品牌，或選手如何自行管理品牌；本文從品牌建立者角度，研究實際操作過程。作者透過英國 16 間代理公司共 28 位從業者的質性訪談，歸納出品牌腦力激盪、品牌支柱及品牌訓練三個步驟，將策略目的與真實性串聯。",
+        "ref": "Abstract、Introduction pp.100–101；Findings pp.105–110",
+        "note": "研究觀點為代理商，並非直接訪談所有選手或消費者。",
+        "road": [
+          "品牌問題",
+          "代理商訪談",
+          "三步驟"
+        ]
+      },
+      {
+        "label": "情境故事",
+        "title": "如何讓飛鏢選手變成可辨識的品牌？",
+        "kind": "假設案例",
+        "body": "假設一位飛鏢選手擁有優異成績、熱心指導新手，並兼顧大學課業。代理商可以先了解他的經驗、個性及長期目標，再選擇少數能持續代表他的品牌支柱，例如競技實力與教育分享，最後訓練本人以一致的方式向粉絲及合作方溝通。這與只追求流量不同，重點是辨識真實且獨特的屬性，再建立能長期維持的策略。",
+        "ref": "延伸：Findings pp.105–110",
+        "note": "自擬案例，非受訪者案例。",
+        "road": [
+          "理解選手",
+          "選擇支柱",
+          "持續表達"
+        ]
+      },
+      {
+        "label": "理論背景",
+        "title": "品牌資產與選手形象如何連結？",
+        "kind": "原文整理",
+        "body": "品牌管理涉及構建、定位與維護品牌資產（Brand Equity）。Aaker、Keller 的品牌資產研究解釋顧客認知的重要性；Arai 等人將選手品牌形象分為競技表現、吸引力外觀與可行銷生活型態。作者指出現有研究已理解品牌包含哪些屬性，但代理商如何從內部協作建立品牌的過程仍較少被探討。因此研究問題從品牌形象構成轉向建立過程與實務角色。",
+        "ref": "Background pp.100–103",
+        "note": "品牌形象模型與三步驟品牌建立流程屬不同用途。",
+        "road": [
+          "品牌資產",
+          "選手形象",
+          "建立流程缺口"
+        ]
+      },
+      {
+        "label": "資料蒐集",
+        "title": "28 位受訪者是如何找到的？",
+        "kind": "方法與證據",
+        "body": "作者採標準抽樣（Criterion Sampling），尋找具運動員合作經驗及品牌建立經驗的英國行銷代理商從業者。先從研究者專業網絡電子郵件邀請 9 人，再以滾雪球抽樣（Snowball Sampling）取得 19 人，合計 28 人來自 16 間公司。每位受訪者都有至少十個選手品牌建構的經驗，19 人為男性，年齡平均 44.3 歲。此樣本有針對性，但未必代表所有代理商。",
+        "ref": "Methods pp.103–104；Table 1",
+        "note": "原文文字的經驗門檻寫超過五年，但表格有一位五年；應依原文保留差異。",
+        "road": [
+          "條件篩選",
+          "9 人",
+          "轉介19 人",
+          "28 人"
+        ]
+      },
+      {
+        "label": "訪談設計",
+        "title": "研究者如何取得可用資料？",
+        "kind": "方法與證據",
+        "body": "研究於 2021 年 5 月至 2022 年 4 月透過線上視訊進行半結構訪談，訪談 55–85 分鐘，合計 31 小時 52 分鐘。問題根據文獻及相近研究設計，對相似問題換一種問法並追問理由以減少社會期許偏誤。參與者同意錄音，研究者轉錄並送回受訪者核對（Member Checking），因保密協議和匿名性而刪除被提及的選手姓名。",
+        "ref": "Methods pp.104–105；Appendix pp.115–116",
+        "note": "以訪談指南作為方法參考，不能從受訪者引述推知品牌實際收益。",
+        "road": [
+          "核心問題",
+          "錄音",
+          "逐字稿",
+          "受訪者核對"
+        ]
+      },
+      {
+        "label": "資料分析",
+        "title": "三步驟如何從訪談中出現？",
+        "kind": "方法與證據",
+        "body": "作者採 Braun 與 Clarke（2006）的六階段主題分析（Thematic Analysis）：熟悉資料、初步編碼、找出主題、檢視主題、定義命名及撰寫報告。研究沒有預設代碼，研究團隊先獨立辨識逐字稿中的模式，再討論與修正編碼及子主題。文中報告編碼一致率超過 90%，並用主題圖整理三個主要主題，形成品牌建構的三步驟。",
+        "ref": "Methods p.105",
+        "note": "一致率是作者報告的分析品質資訊，不代表結論完全客觀或適用所有運動。",
+        "road": [
+          "逐字稿",
+          "代碼",
+          "子主題",
+          "三階段"
+        ]
+      },
+      {
+        "label": "步驟一",
+        "title": "品牌腦力激盪（Brand Brainstorming）",
+        "kind": "原文整理",
+        "body": "代理商與選手透過深度對話了解其性格、背景、興趣、目標與運動相關特質，先廣泛列出可能成為品牌的屬性。代理商提供行銷專長、較外部的觀點及產業知識；選手提供對自身的理解。此階段的重點是保持開放並理解本人，而不是直接把市場熱門形象套在選手身上。訪談顯示真實性是之後能維持一致品牌的重要條件。",
+        "ref": "Findings pp.105–107；Figure 1 p.106",
+        "note": "這是受訪者描述的工作方法，並非以實驗比較哪種方法最佳。",
+        "road": [
+          "對話",
+          "理解人",
+          "辨識特質"
+        ]
+      },
+      {
+        "label": "步驟二",
+        "title": "品牌支柱（Brand Pillaring）",
+        "kind": "原文整理",
+        "body": "代理商從已辨識的屬性中選擇少數獨特、真實且具市場吸引力的支柱，讓品牌具備清楚定位。競技成績可能重要，但選手的背景、價值觀、故事及非競技特質也可能協助區隔。代理商根據經驗和市場理解判斷什麼有吸引力，同時與選手確認是否符合真實本人。不同運動情境及職涯階段可能需要不同支柱，而不是統一套用。",
+        "ref": "Findings pp.107–109",
+        "note": "受訪者談及的市場吸引力屬實務判斷，未直接調查粉絲驗證。",
+        "road": [
+          "候選屬性",
+          "選擇定位",
+          "品牌支柱"
+        ]
+      },
+      {
+        "label": "步驟三",
+        "title": "品牌訓練（Brand Training）",
+        "kind": "原文整理",
+        "body": "支柱確立後，代理商協助選手與經紀人對核心品牌特徵達成共識，並訓練如何在日後訪談、社群媒體與其他對外溝通中一致表達。研究中許多選手或經紀人自行負責社群管理，代理商主要提供使用指引、內容示例或持續諮詢。若選手不理解或不認同品牌定位，即使初期設計精緻，長期仍可能難以真實維護。",
+        "ref": "Findings pp.109–110",
+        "note": "三個階段都有協作，但代理商與選手的投入程度可隨階段改變。",
+        "road": [
+          "共識",
+          "訓練",
+          "一致性"
+        ]
+      },
+      {
+        "label": "結論及限制",
+        "title": "研究能證明品牌一定成功嗎？",
+        "kind": "結論與證據",
+        "body": "本文貢獻在於把原本較少被揭露的品牌內部建構過程整理成可理解的操作路徑，說明代理商專長與選手投入如何共同形成獨特且真實的品牌。作者指出主要限制是樣本為具資源委託代理商的選手案例、代理商自我回報、單一英國環境，以及受訪者資歷與性別結構等；疫情期間、運動員性別差異也值得後續研究。原文沒有測量品牌流程前後的贊助額或品牌價值提升。",
+        "ref": "Discussion pp.110–112；Limitations pp.112–113",
+        "note": "路徑是質性發現，並非保證商業成果的公式。",
+        "road": [
+          "三步驟",
+          "學術貢獻",
+          "外部效度限制"
+        ]
+      },
+      {
+        "label": "專題應用",
+        "title": "如何以三步驟設計你自己的研究？",
+        "kind": "研究應用推論",
+        "body": "可以將三步驟作為訪談研究的候選構面：選手怎麼辨識個人品牌特質、如何選擇支柱、如何維持內容一致性？另向贊助商詢問其重視的選手特質與合作條件，確認兩者是否契合。臺灣飛鏢選手未必聘用代理商，可比較自行經營、協會協助及外部專業合作等模式，探索是否出現相同或不同流程。保留新主題及反例，不直接把原研究步驟當成必然順序。",
+        "ref": "應用依據 Findings pp.105–110；Limitations pp.112–113",
+        "note": "方法與研究構面建議，不是臺灣選手實證發現。",
+        "road": [
+          "品牌探索",
+          "合作契合",
+          "本地驗證"
+        ]
+      }
+    ]
+  },
+  {
+    "author": "Romanelli et al.",
+    "year": "2026",
+    "short": "小眾運動贊助",
+    "title": "低媒體曝光運動的贊助關係",
+    "english": "Sponsorship Dynamics in Low-Media-Coverage Sports: An Examination of Norwegian Individual Athletes and Their Sponsors",
+    "doi": "https://doi.org/10.3390/businesses6010007",
+    "type": "質性內容分析",
+    "range": "pp. 1–17（文章頁碼）",
+    "summary": "作者從挪威低媒體曝光的個人運動切入，探討企業為何贊助選手，以及選手如何取得合作。研究採半結構式專家訪談，以贊助動機矩陣和選手品牌形象模型作為分析依據。摘要指出，成本效益、真實性、價值一致性及社群媒體曝光等因素具有重要性。完整研讀將確認資料如何支持這些結果，以及它們能否延伸至臺灣飛鏢。",
+    "lessons": [
+      {
+        "label": "論文全貌",
+        "title": "曝光有限的選手為何仍獲得贊助？",
+        "kind": "原文整理",
+        "body": "Romanelli、Kjærstad 與 Moustakas 研究挪威低媒體曝光個人運動中，企業為何贊助選手及選手如何取得合作。作者以長跑、越野跑與定向越野為研究情境，結合贊助動機矩陣（SMM）和選手品牌形象模型（MABI），訪談三名企業贊助專家與三名精英選手。結果涉及企業動機、選手特質、贊助啟動及合作條件四大主題。",
+        "ref": "§1 pp.1–3；§3–5 pp.6–14",
+        "note": "樣本是挪威特定運動的六位受訪者，不代表所有小眾運動。",
+        "road": [
+          "研究問題",
+          "理論",
+          "雙方訪談",
+          "四主題"
+        ]
+      },
+      {
+        "label": "情境故事",
+        "title": "企業為何願意贊助曝光不高的選手？",
+        "kind": "假設案例",
+        "body": "假設一間飛鏢品牌有有限預算，一位世界知名選手要求高額贊助，另一位地方選手雖然曝光較少，但在品牌目標社群中具信任且願意提供真實使用回饋。贊助商可能重視受眾契合、成本、產品知識及社群連結。選手則可能期待獲得器材、旅費或競技資源。這說明贊助必須同時理解企業與選手兩方目的，不能只由追蹤人數推論合作價值。",
+        "ref": "延伸：§4.1–4.4 pp.8–12",
+        "note": "自擬飛鏢情境，原文未直接研究這兩個選手。",
+        "road": [
+          "企業動機",
+          "選手特質",
+          "互惠條件"
+        ]
+      },
+      {
+        "label": "贊助動機矩陣",
+        "title": "企業為什麼願意付出資源？",
+        "kind": "原文整理",
+        "body": "SMM（Sponsorship Motive Matrix）由 Slåtten 等人提出，區分市場動機（Market）、社會動機（Society）、連結動機（Bond）及內部群體動機（Clan）。市場重視品牌知名度及銷售；社會動機重視回饋社會與運動；連結動機關乎夥伴關係或知識交換；群體動機關乎員工認同與企業內部團結。四種動機提供分析視角，而非固定優先順序。",
+        "ref": "§2.2 pp.4–5",
+        "note": "本研究結果以市場為主，連結與社會次之；不代表每家企業皆相同。",
+        "road": [
+          "市場",
+          "社會",
+          "連結",
+          "群體"
+        ]
+      },
+      {
+        "label": "選手品牌形象",
+        "title": "MABI 為什麼是贊助者的參考？",
+        "kind": "原文整理",
+        "body": "Arai 等人（2013）的選手品牌形象模型（Model of Athlete Brand Image）包含競技表現、吸引力外觀及可行銷生活型態三大構面。競技表現包括技能、競賽風格、運動精神及競爭；外觀包括辨識特徵、體能與形象；生活型態包括人生故事、典範角色、關係維護。作者用它理解贊助商重視何種特質，並與 SMM 的企業動機結合。",
+        "ref": "§2.3–2.4 pp.5–6",
+        "note": "MABI 是引用的既有理論框架，不是本研究新開發的量化量表。",
+        "road": [
+          "競技表現",
+          "形象",
+          "生活與關係"
+        ]
+      },
+      {
+        "label": "資料蒐集",
+        "title": "六位受訪者如何選出？",
+        "kind": "方法與證據",
+        "body": "作者採目的性抽樣（Purposive Sampling）兼具便利取樣，因目標領域的專家有限。企業方要有贊助低媒體曝光個人選手的經驗且直接負責合作；選手方須符合挪威精英或發展中精英條件、參與指定運動，並有現任或過去贊助。樣本包含三家運動相關企業的男性贊助專家及三名選手（兩男一女），研究目標是深入理解而非人口比例推估。",
+        "ref": "§3.2 pp.6–7；Table 1",
+        "note": "選案條件與時間、運動及地區均有限；表一列出匿名代碼。",
+        "road": [
+          "篩選條件",
+          "三企業",
+          "三選手"
+        ]
+      },
+      {
+        "label": "訪談與分析",
+        "title": "資料如何整理成主題？",
+        "kind": "方法與證據",
+        "body": "研究設計兩套半結構訪談指南，訪談透過 Teams 進行，每次 25–40 分鐘，於 2024 年 2 至 3 月執行。訪談以參與者母語進行、錄音轉錄並譯成英文，另有預試與知情同意。作者採質性內容分析（Hsieh & Shannon, 2005），兼具依 SMM、MABI 的演繹編碼與由資料出現的歸納編碼，反覆檢查並比較企業與選手回覆。",
+        "ref": "§3.2–3.3 pp.6–8",
+        "note": "方法段落稱三個較廣分類；結果段落呈現四類（另將贊助啟動獨列）。保留原文差異。",
+        "road": [
+          "訪談",
+          "轉錄翻譯",
+          "混合編碼",
+          "雙方比較"
+        ]
+      },
+      {
+        "label": "研究結果一",
+        "title": "贊助商與選手想得到的不同",
+        "kind": "結論與證據",
+        "body": "企業受訪者主要談市場曝光、成本效益，以及回饋運動、社群關係、產品開發知識等補充動機；三位企業方皆提及成本效益。選手則主要希望獲得財務或資源支持，以支付參賽及改善訓練條件。研究顯示雙方都有價值需求，但優先目標不同，因此找贊助時不能只描述自己需要資金，而要說明如何支持對方的目標。",
+        "ref": "§4.1 pp.8–9",
+        "note": "動機歸納來自六位受訪者，不是全國企業動機比例。",
+        "road": [
+          "市場與成本",
+          "社會與連結",
+          "選手支持"
+        ]
+      },
+      {
+        "label": "研究結果二",
+        "title": "企業觀察哪些選手特質？",
+        "kind": "結論與證據",
+        "body": "受訪選手認為競技成績吸引企業；企業也重視表現，但還考慮個性、價值一致、真實性、媒體可見度及社群參與。即使大眾曝光不足，若選手與贊助商品牌的特定受眾高度重疊，仍可能有吸引力。受訪者也談到選手面臨創作社群內容的壓力。研究不表示粉絲數一定比成績更重要，而是指出兩者的作用可能依對象及情境而不同。",
+        "ref": "§4.2 pp.9–10",
+        "note": "不同受訪角色的感受不必相同；不能據此計算品牌價值。",
+        "road": [
+          "競技",
+          "真實個性",
+          "社群及受眾"
+        ]
+      },
+      {
+        "label": "研究結果三",
+        "title": "贊助啟動是什麼？",
+        "kind": "結論與證據",
+        "body": "贊助啟動（Sponsorship Activation）是運用合作權益創造品牌曝光與其他回報，而非僅簽約或放標誌。這項研究發現低曝光選手的合作啟動整體有限，通常以自然使用產品、社群發文為主，較大合作才可能有照片素材及活動參與。受訪者也談及攤位互動、員工訓練及講座等可能方式，說明企業與選手可進一步設計互惠活動。",
+        "ref": "§4.3 pp.10–11",
+        "note": "作者描述目前啟動程度，沒有測量不同啟動方案的 ROI。",
+        "road": [
+          "合作權益",
+          "執行活動",
+          "潛在回報"
+        ]
+      },
+      {
+        "label": "研究結果四",
+        "title": "贊助合作如何開始與維持？",
+        "kind": "結論與證據",
+        "body": "小眾選手通常須主動接觸企業，也可能因競賽表現被主動邀約。受訪者談到自我推銷的心理障礙、產品品質及品牌契合，以及企業重視準備完善的合作提案。三位選手當時都有實物贊助（In-kind），現金合作少見；混合贊助（Hybrid）可結合產品及獎勵，條件可能涉及社群貼文、競品排他、出席與持續表現。企業較重曝光與額外價值，選手較重成績，反映期待差異。",
+        "ref": "§4.4 pp.11–12",
+        "note": "樣本中的合約型態不代表所有運動或市場。",
+        "road": [
+          "主動接觸",
+          "契合",
+          "合作條件",
+          "維持"
+        ]
+      },
+      {
+        "label": "結論與限制",
+        "title": "研究能推廣到所有小眾運動嗎？",
+        "kind": "結論與證據",
+        "body": "作者認為低媒體曝光個人運動贊助具有關係性、選擇性，市場動機搭配連結、社會動機，並受真實性與社群媒體影響。實務上建議選手以受眾契合、品牌一致與社群價值提出合作方案，企業可探索多位微型影響者合作。然而樣本小、企業皆運動相關且企業方皆為男性，資料為自我回報，翻譯與解讀也可能帶來偏差。微型影響者方案是建議，並未被實驗驗證。",
+        "ref": "§5 pp.12–14",
+        "note": "作者建議後續擴充運動、贊助商與性別多樣性，並量化合作成果。",
+        "road": [
+          "關係性贊助",
+          "實務建議",
+          "研究限制"
+        ]
+      },
+      {
+        "label": "專題應用",
+        "title": "如何建立臺灣飛鏢贊助研究問題？",
+        "kind": "研究應用推論",
+        "body": "可以從企業角度使用 SMM 詢問市場、社會、關係與內部動機，另從選手角度用 MABI 探討競技表現、個人形象及可行銷特質，再追問合作形式、啟動程度、受眾匹配與評估方式。兩方資料可相互比較，避免單從選手推測企業動機。若要驗證社群曝光是否提高贊助額，需另蒐集實際合約、曝光與長期績效等可比較資料，並控制其他影響因素。",
+        "ref": "應用依據 §2–5 pp.3–14",
+        "note": "轉化為研究架構的建議；尚未在臺灣驗證。",
+        "road": [
+          "企業需求",
+          "選手資源",
+          "合作與成效"
+        ]
+      }
+    ]
+  }
+];
+const synthesis={"author":"跨文獻整合","year":"","short":"研究架構","title":"六篇文獻如何串成研究架構？","english":"Cross-paper synthesis · application to Taiwanese darts","type":"研究設計建議","range":"6 篇文獻","doi":"","lessons":[{"label":"宏觀背景","title":"先定義問題，而非直接找贊助答案","kind":"研究應用推論","body":"Dowling 提供組織、系統與職業三種職業化視角，Davis 提供 PDC 的歷史轉型個案。兩篇可共同支援研究背景：飛鏢產業如何形成職涯、賽事與商業發展條件。然而 Dowling 不是品牌行銷研究，Davis 也沒有直接比較高爾夫與網球。若要進行跨運動比較，應另蒐集可比較的產業、制度與市場資料，確認不同情境的可移植條件。","ref":"Dowling §2–4；Davis pp.3–21","note":"本網站整合推論，非兩篇共同驗證結果。","road":["概念背景","歷史個案","本地問題"]},{"label":"核心機制","title":"品牌如何轉化為合作價值？","kind":"研究應用推論","body":"Woratschek 的 SVF 讓我們把選手、企業、賽事與受眾視為價值共創網絡。Manoli 與 Doyle 的三步驟解釋選手品牌如何發展；Romanelli 的 SMM 與 MABI 則從企業動機和選手特質理解贊助合作。可以探索品牌支柱是否符合企業目標，以及雙方如何設計贊助啟動及共同創造價值，但不能將這些文章直接合併成已證明的因果模式。","ref":"Woratschek §5–6；Manoli Findings；Romanelli §2–5","note":"以文獻形成待驗證問題，不假定品牌必然造成贊助成效。","road":["品牌建構","合作契合","價值共創"]},{"label":"研究方法","title":"如何讓證據支持研究結論？","kind":"研究應用推論","body":"以 Eisenhardt 的個案建構方法設計研究，先確認分析單位及選案標準，再從選手、企業及相關組織蒐集資料。依個案內與跨個案分析，將選手品牌、企業需求、合作條件及實際活動整理為可比較矩陣，尋找相似、相反及替代解釋。借鑑 Manoli 與 Romanelli 的訪談及分析方法，保留逐字稿定位、編碼與審查紀錄，避免用概念推論冒充資料證據。","ref":"Eisenhardt Table 1；Manoli Methods；Romanelli §3","note":"研究方法仍需教授核准，不能直接以本網站代替正式研究計畫。","road":["選案","蒐集證據","分析矩陣","理論命題"]},{"label":"研究輸出","title":"專題應如何呈現最終結果？","kind":"研究應用推論","body":"最終可形成三類輸出：第一是臺灣飛鏢的產業及職涯背景；第二是選手品牌與企業贊助需求的合作構面；第三是由實際案例歸納的可行合作模式與限制。對每項結論標示證據來源、適用範圍及未獲驗證之處。若欲主張品牌策略能提升贊助收入，需再蒐集可比較的成效資料並控制其他因素。文獻支持概念，實際研究才提供臺灣案例證據。","ref":"六篇原文綜整；本網站之研究設計建議","note":"非已驗證成果，需另行研究。","road":["產業背景","合作模式","實證與限制"]}]}
+;
+const quizzes=[
+[{"q":"若協會聘用全職管理人員，這首先屬於哪種分析層級？","o":["組織職業化","系統職業化","職業專業化"],"a":0,"e":"研究對象是組織內部的人事與管理方式。"},{"q":"Dowling 用什麼方法建立三類職業化？","o":["問卷因素分析","跨領域文獻比較與概念綜整","訪談職業飛鏢選手"],"a":1,"e":"本文主要回顧既有文獻，沒有自行蒐集問卷或訪談。"},{"q":"三種職業化如何應用到臺灣飛鏢專題？","o":["當作已驗證的因果模型","直接套用成量表","作為不同層級的產業與職涯分析背景"],"a":2,"e":"分類可提供觀察視角，但沒有建立正式量表或因果效果。"}],
+[{"q":"Davis 的主要資料是什麼？","o":["半結構式訪談及歷史檔案","全國代表性問卷","隨機分配賽事實驗"],"a":0,"e":"本文以訪談和檔案重建 PDC 的歷史變革。"},{"q":"Hearn 的制度創業角色主要體現在哪裡？","o":["改變飛鏢規則的全部內容","運用媒體與商業網絡促進組織轉型","獨自完成所有選手訓練"],"a":1,"e":"其媒體知識、資源與人脈是文中所解釋的重要催化因素。"},{"q":"這篇論文能否證明在臺灣複製 PDC 就會成功？","o":["能，所有市場相同","能，歷史事件已經證明","不能，須檢查本地制度與市場條件"],"a":2,"e":"個案的歷史解釋不是其他地區的實證驗證。"}],
+[{"q":"球迷共同形成現場氣氛，最能說明什麼？","o":["商品在生產時已固定全部價值","價值由多方共同創造","運動價值只等於門票收入"],"a":1,"e":"球迷、選手與主辦方等整合資源，共同產生體驗。"},{"q":"選手與單一贊助商的合作關係屬哪個 SVF 層級？","o":["Intra-level","Meso-level","Micro-level"],"a":2,"e":"Micro-level 關心雙方或少數行動者之間的關係。"},{"q":"十項基礎前提是如何建立的？","o":["以 SDL 和運動管理文獻進行概念推導","透過因素分析從問卷得出","以實驗驗證全部前提"],"a":0,"e":"這是概念性架構，並非十個經統計驗證的變數。"}],
+[{"q":"選案希望找出成功與失敗案例的差異，屬於何種抽樣邏輯？","o":["理論抽樣","隨機抽樣估計比例","抽籤決定案例"],"a":0,"e":"理論抽樣為重現、對比或擴展理論而選擇案例。"},{"q":"若選手與贊助商的說法不一致，該怎麼辦？","o":["只保留較有名一方的回答","保留矛盾並尋找文件、其他證據與解釋","直接算平均"],"a":1,"e":"多來源證據有助於檢查構念與替代解釋。"},{"q":"理論飽和的主要判斷是什麼？","o":["剛好四個個案","訪談滿十人","新增資料帶來的理論改善已十分有限"],"a":2,"e":"個案數量不是強制定額，飽和是新增知識有限的狀態。"}],
+[{"q":"研究資料來自誰？","o":["28 位英國行銷代理商從業者","28 位選手的球迷","16 個國家的贊助商"],"a":0,"e":"28 位從業者來自 16 間英國代理公司。"},{"q":"品牌支柱階段的主要工作是什麼？","o":["刪除所有非競技特質","選擇真實、獨特且具吸引力的核心特質","只依粉絲人數選擇定位"],"a":1,"e":"從候選特質選擇可維持且具市場意義的品牌定位。"},{"q":"三步驟能直接證明贊助額增加嗎？","o":["可以，因受訪者有經驗","可以，一致率高便等同營收證據","不能，原文未測量流程前後的贊助額"],"a":2,"e":"訪談歸納流程不等於商業成效的因果證據。"}],
+[{"q":"企業提供器材、選手回饋產品設計知識，後者較符合哪個 SMM 動機？","o":["群體動機","連結動機","市場動機必然是唯一動機"],"a":1,"e":"連結動機包括關係與知識交換。"},{"q":"贊助啟動指的是什麼？","o":["使用合作權益進行實際行銷活動","簽訂合約即完成全部價值","選手只能佩戴標誌"],"a":0,"e":"贊助啟動指實際運用合作權益，創造曝光或其他回報。"},{"q":"研究的六位參與者能支持何種結論？","o":["挪威所有企業都偏好實物贊助","可精確估計全臺贊助機率","探索特定情境下的合作模式及待驗證問題"],"a":2,"e":"小樣本深度訪談適合探索，不能直接推估其他市場比例。"}]
+]
+;
+const all=[...papers,synthesis],total=papers.reduce((n,x)=>n+x.lessons.length,0),key='odi-cel-v2-2026';let p=0,s=0,size=17,focus=false,done=new Set(),scores={};
+try{const saved=JSON.parse(localStorage.getItem(key)||'{}');p=Number.isInteger(saved.p)&&saved.p>=0&&saved.p<all.length?saved.p:0;s=Number.isInteger(saved.s)&&saved.s>=0&&saved.s<all[p].lessons.length?saved.s:0;size=[15,17,19,21].includes(saved.size)?saved.size:17;done=new Set(Array.isArray(saved.done)?saved.done.filter(x=>typeof x==='string'):[]);scores=saved.scores&&typeof saved.scores==='object'?saved.scores:{}}catch(_){}
+function save(){try{localStorage.setItem(key,JSON.stringify({p,s,size,done:[...done],scores}))}catch(_){}}
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
+all.forEach((paper,i)=>{const o=el('option','',i===6?'跨文獻整合 · 專題研究架構':`${String(i+1).padStart(2,'0')}  ${paper.author} (${paper.year}) · ${paper.short}`);o.value=i;by('paper').append(o)});
+function render(){const paper=all[p],l=paper.lessons[s],n=paper.lessons.length,completed=paper.lessons.filter((_,i)=>done.has(`${p}:${i}`)).length;by('paper').value=p;by('chapter').replaceChildren();by('steps').replaceChildren();paper.lessons.forEach((item,i)=>{const label=item.label;const opt=el('option','',`${String(i+1).padStart(2,'0')}  ${label}`);opt.value=i;by('chapter').append(opt);const b=el('button','step');b.type='button';b.setAttribute('aria-current',i===s?'step':'false');b.append(el('span','no',String(i+1).padStart(2,'0')),el('span','',label));if(done.has(`${p}:${i}`))b.append(el('span','tick','✓'));b.onclick=()=>{s=i;render()};by('steps').append(b)});by('chapter').value=s;by('author').textContent=paper.year?paper.author+' ('+paper.year+')':paper.author;by('type').textContent=paper.type;by('papername').textContent=paper.title;by('eng').textContent=paper.english;by('doi').hidden=!paper.doi;if(paper.doi)by('doi').href=paper.doi;by('section').textContent=`第 ${s+1} / ${n} 節 · ${l.label}`;by('kind').textContent=l.kind;by('title').textContent=l.title;by('body').textContent=l.body;by('ref').textContent=l.ref;by('evidence').textContent=l.note;by('road').replaceChildren();l.road.forEach((r,i)=>{if(i)by('road').append(el('b','','→'));by('road').append(el('span','',r))});by('prev').disabled=p===0&&s===0;by('next').disabled=p===6&&s===n-1;by('prev').textContent=s===0?'← 上一篇':'← 上一節';by('next').textContent=s===n-1?(p===5?'跨文獻整合 →':'下一篇 →'):'下一節 →';by('done').textContent=done.has(`${p}:${s}`)?'✓ 已理解':'標記已理解';by('done').classList.toggle('done',done.has(`${p}:${s}`));by('status').textContent=`${completed} / ${n}`;by('fill').style.width=completed/n*100+'%';by('progress').setAttribute('aria-valuenow',completed);by('progress').setAttribute('aria-valuemax',n);let count=[...done].filter(v=>{const [a,b]=v.split(':').map(Number);return a>=0&&a<6&&b>=0&&b<papers[a].lessons.length}).length;by('note').textContent=`六篇論文進度 ${count} / ${total} · 進度儲存於本機瀏覽器。${p<6&&Number.isInteger(scores[p])?' 本篇測驗 '+scores[p]+'/3。':''}`;root.style.setProperty('--reader-size',size+'px');by('smaller').disabled=size<=15;by('larger').disabled=size>=21;by('review').hidden=p>=6;by('quiz').hidden=true;by('quiz').replaceChildren();save()}
+function move(dir){const n=all[p].lessons.length;if(dir>0){if(s<n-1)s++;else if(p<all.length-1){p++;s=0}}else{if(s>0)s--;else if(p>0){p--;s=all[p].lessons.length-1}}render()}
+function quiz(){if(p>=6)return;const section=by('quiz');if(!section.hidden){section.hidden=true;return}section.hidden=false;section.replaceChildren(el('h2','','本篇理解驗收'));const form=el('form');const qs=quizzes[p];qs.forEach((q,i)=>{const fs=el('fieldset');fs.append(el('legend','',`${i+1}. ${q.q}`));q.o.forEach((v,j)=>{const label=el('label');const inp=el('input');inp.type='radio';inp.name='q'+i;inp.value=j;inp.required=true;label.append(inp,el('span','',v));fs.append(label)});const fb=el('p','feedback');fb.id='quiz-fb-'+i;fs.append(fb);form.append(fs)});const btn=el('button','primary','檢查答案');btn.type='submit';form.append(btn);const out=el('p','feedback');out.setAttribute('aria-live','polite');form.append(out);form.onsubmit=e=>{e.preventDefault();const values=new FormData(form);let score=0;qs.forEach((q,i)=>{const ok=Number(values.get('q'+i))===q.a;if(ok)score++;form.querySelector('#quiz-fb-'+i).textContent=(ok?'✓ 正確：':'正確答案：'+q.o[q.a]+'。')+q.e});scores[p]=score;out.textContent=`本次結果：${score} / ${qs.length}。請回頭核對不熟悉的單元。`;save()};section.append(form);section.scrollIntoView({behavior:'smooth',block:'nearest'})}
+by('paper').onchange=e=>{p=Number(e.target.value);s=0;render()};by('chapter').onchange=e=>{s=Number(e.target.value);render()};by('prev').onclick=()=>move(-1);by('next').onclick=()=>move(1);by('done').onclick=()=>{const k=`${p}:${s}`;if(done.has(k))done.delete(k);else done.add(k);render()};by('smaller').onclick=()=>{size=Math.max(15,size-2);render()};by('larger').onclick=()=>{size=Math.min(21,size+2);render()};by('focus').onclick=()=>{focus=!focus;by('shell').classList.toggle('focus',focus);by('focus').setAttribute('aria-pressed',String(focus))};by('review').onclick=quiz;render();})();
+</script></div></body></html>

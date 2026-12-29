@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="三日精讀運動管理論文：原文意旨、圖解、方法與證據"><title>論文精讀室｜橙黑編輯版</title>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="三日精讀運動管理論文：原文意旨、圖解、方法與證據"><title>論文精讀室｜柔光閱讀版</title>
 <style>
 :root{
   --bg:#f4f1ed;--paper:#ffffff;--ink:#241718;--muted:#655b57;--line:#d8d0ca;
@@ -94,8 +94,79 @@ h2{font-size:23px;line-height:1.45}h3{font-size:17px}small,.small{font-size:13px
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.top,.daybar,.sidebar,.aside,.foot,.tools,.notes,.mobile-chapter{display:none!important}.layout{display:block;padding:0}.article,.case{box-shadow:none;border-color:#bbb}.reader{max-width:none}body{background:white}}
 [hidden]{display:none!important}
+
+/* Soft editorial reading theme: warm paper, quiet contrast, accent by intent. */
+:root{
+  --bg:#f2eee7;--paper:#fffdf8;--ink:#41372f;--muted:#75685d;--line:#e2d9cb;
+  --green:#704d38;--soft:#f0e7dc;--gold:#ad6b43;--example:#f6ede1;--dark:#58493d;
+  --orange:#b8734b;--accent-text:#855033;--accent-bg:#f1e0cf;--shadow:0 3px 18px #49372a07;
+}
+body{font-weight:400;line-height:1.75}
+button,select{border-radius:9px;border-color:var(--line)}
+button:hover{background:var(--soft);border-color:#c7b4a2}
+button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent-text);outline-offset:3px}
+a{color:var(--accent-text)}
+h1{font-size:clamp(29px,3vw,36px);line-height:1.5;font-weight:650;letter-spacing:.015em}
+.top{background:#eae0d3;color:var(--ink);border-bottom:1px solid #d8cbb9;padding:22px max(24px,calc((100vw - 1410px)/2));gap:18px}
+.brand{gap:15px}.brandmark{background:#ead2bc;color:#704a33;border-radius:12px;width:46px;height:46px;font-size:25px;font-weight:600;border:1px solid #d6bfa8}
+.brand h1{font-size:clamp(24px,2.6vw,30px);font-weight:650;letter-spacing:.025em}
+.brand p{color:var(--muted);font-size:13px}
+.tools button,.tools a{color:var(--ink);border-color:#d5c7b5;border-radius:8px;background:#f7f0e6}
+.tools button:hover,.tools a:hover,.tools button[aria-pressed=true]{background:var(--accent-bg);border-color:#d2ac88;color:var(--ink)}
+.daybar{background:#fcfaf5;border-bottom:1px solid var(--line);gap:15px}
+.daybar .days{border-radius:9px;background:#f7f1e9;border-color:var(--line)}
+.daybar button{font-weight:600;color:var(--muted)}
+.daybar button.active{background:var(--accent-bg);color:var(--accent-text)}
+.daybar select{font-weight:500}
+.track{background:#e8ded0;border-radius:10px;height:6px}
+.track>div{background:var(--orange);border-radius:10px}
+.progressline{font-weight:500}
+.layout{gap:26px;padding-top:30px}
+.sidebar{background:#f9f5ee;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:17px 12px;scrollbar-color:#d0bfae #f9f5ee}
+.side-head{margin-bottom:11px}.side-head h2{font-weight:650;letter-spacing:.025em}.sidebar .small{color:var(--muted)}
+.search{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;margin-bottom:9px}
+.search::placeholder{color:var(--muted)}
+.chapter{border:0;border-left:3px solid transparent;border-radius:7px;color:var(--ink);padding:11px 8px;margin:2px 0;font-weight:400}
+.chapter .n{color:var(--muted)}.chapter .tick{color:var(--accent-text)}
+.chapter:hover{background:#f1e9df;color:var(--ink)}
+.chapter.active{background:var(--accent-bg);color:var(--accent-text);font-weight:650;border-left-color:var(--orange)}
+.chapter.active .n,.chapter.active .tick{color:var(--accent-text)}
+.paper-info{padding:0 4px 17px;margin-bottom:19px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--muted);font-weight:650;letter-spacing:.045em;gap:9px}
+.eyebrow::before{width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.paper-title{font-size:clamp(20px,2vw,24px);font-weight:650;line-height:1.5;letter-spacing:0}
+.english{color:var(--muted)}
+.pill{background:#efe6d9;color:#704d38;border-radius:5px;font-weight:650;letter-spacing:.02em}
+.pill.example{background:var(--example);border-color:var(--line);color:var(--accent-text)}
+.article{background:var(--paper);border:1px solid var(--line);border-top:3px solid #c99e7e;border-radius:13px;padding:clamp(25px,4vw,44px);box-shadow:var(--shadow)}
+.article .sub{margin-bottom:17px}.article h1{margin-bottom:22px}
+.body{line-height:2.02;letter-spacing:.023em;font-weight:400}
+.sectionlabel{color:var(--muted);font-weight:600;letter-spacing:.035em}
+.concept{background:#f5f0e8;border:1px solid #e8dfd1;border-radius:11px;padding:18px 0;margin-top:28px}
+.concept h3{font-weight:650}
+.diagram div{background:#fffdf8;border:1px solid #dfd3c4;border-top:1px solid #dfd3c4;border-radius:8px;font-weight:550;min-height:68px}
+.diagram div:last-child{background:#f3e6d7;border-top-color:#dfd3c4}
+.evidence{border-top:1px solid var(--line)}.evidence summary,.case summary,.notes summary{font-weight:650;color:var(--green)}
+.evidence summary::marker,.case summary::marker,.notes summary::marker{color:var(--accent-text)}
+.case{border:1px solid var(--line);border-left:3px solid #c99e7e;border-radius:11px}
+.case[open]{background:#fdf9f3}.case-end{border-radius:8px;color:var(--ink)}
+.notes{border-radius:11px}.notes textarea{border-radius:8px}
+.primary{background:#e9cbae;border:1px solid #d5b08e;color:#65432e;font-weight:650}
+.primary:hover{background:#e4bf9d;border-color:#bd9672;color:#65432e}
+.done{background:#e8ddd0;color:#65432e;border-color:#d9c6b3;font-weight:650}
+.done:hover{background:#deccba;color:#65432e}
+.aside .panel{border:1px solid var(--line);border-radius:11px;padding:18px 16px;box-shadow:var(--shadow)}
+.panel h3{font-weight:650}.panel .dayslist{gap:4px}
+.paperbtn{border:0;border-bottom:1px solid var(--line);border-radius:7px;font-weight:550}
+.paperbtn.active{background:#f2e8dc;color:#704d38;border-left:3px solid #c99e7e;font-weight:650}
+.quiz{border:1px solid var(--line);border-top:3px solid #c99e7e;border-radius:11px}
+.quiz legend{font-weight:650}
+.feedback{border-radius:8px}
+.no-content{border-top:3px solid #c99e7e;border-radius:11px}
+@media(max-width:700px){.top{padding:18px 16px}.brandmark{width:39px;height:39px;font-size:23px}.brand h1{font-size:25px}.layout{padding-top:20px}.article{padding:24px 19px}.article h1{font-size:28px}.body{line-height:1.95}.paper-title{font-size:20px}.daybar{gap:9px}}
+
 </style></head><body>
-<header class="top"><div class="brand"><div class="brandmark" aria-hidden="true">R</div><div><h1>論文精讀室</h1><p>橙黑編輯版 · 三日精讀</p></div></div><nav class="tools" aria-label="閱讀工具"><button id="less" type="button">A−</button><button id="more" type="button">A＋</button><button id="focus" type="button" aria-pressed="false">專注模式</button><button id="export" type="button">匯出筆記</button><a href="../deep-read/">原精讀版</a></nav></header>
+<header class="top"><div class="brand"><div class="brandmark" aria-hidden="true">R</div><div><h1>論文精讀室</h1><p>柔光閱讀版 · 三日精讀</p></div></div><nav class="tools" aria-label="閱讀工具"><button id="less" type="button">A−</button><button id="more" type="button">A＋</button><button id="focus" type="button" aria-pressed="false">專注模式</button><button id="export" type="button">匯出筆記</button><a href="../deep-read/">原精讀版</a></nav></header>
 <div class="daybar"><div class="days" aria-label="研讀日"><button data-day="1">DAY 1</button><button data-day="2">DAY 2</button><button data-day="3">DAY 3</button></div><label for="paper" class="sr">論文</label><select id="paper"></select><div class="progress"><div class="progressline"><span>精讀進度</span><span id="total-progress">0 / 100</span></div><div class="track" role="progressbar" aria-valuemin="0" aria-label="總精讀進度"><div id="progress-fill"></div></div></div></div>
 <div class="layout"><aside class="sidebar"><div class="side-head"><h2>本篇目錄</h2><span id="side-progress" class="small"></span></div><input id="search" class="search" type="search" placeholder="搜尋單元" aria-label="搜尋本篇單元"><nav id="toc" aria-label="論文章節"></nav></aside>
 <main class="reader" id="main"><div id="paper-info" class="paper-info"></div><select id="mobile-chapter" class="mobile-chapter" aria-label="選擇章節"></select><div id="lesson"></div><div id="case"></div><div id="notes"></div><div class="foot" id="foot"><button id="prev" type="button">上一節</button><button id="done" type="button">標記已理解</button><button id="next" class="primary" type="button">下一節</button><button id="review" type="button">本篇測驗</button></div><div id="quiz"></div></main>

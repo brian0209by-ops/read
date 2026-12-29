@@ -267,8 +267,8 @@ state.p=Math.max(0,Math.min(papers.length-1,Number(state.p)||0));state.s=Math.ma
 const save=()=>{try{localStorage.setItem(storeKey,JSON.stringify(state))}catch{}};
 const pid=()=>state.p+":"+state.s;
 const firstDay=d=>papers.findIndex(p=>p.day===d);
-function setPaper(p){state.p=Number(p);state.s=0;$("search").value="";render(true)}
-function setLesson(s){state.s=Number(s);render(true)}
+function setPaper(p){state.p=Number(p);state.s=0;$("search").value="";render(true);if(mode==="C")drawer.open=false}
+function setLesson(s){state.s=Number(s);render(true);if(mode==="C")drawer.open=false}
 function nav(){const p=papers[state.p];document.querySelectorAll("[data-day]").forEach(b=>b.classList.toggle("active",Number(b.dataset.day)===p.day));$("paper").innerHTML=papers.map((x,i)=>'<option value="'+i+'">'+esc("DAY "+x.day+" · "+x.author+" "+x.year+"｜"+x.title)+'</option>').join("");$("paper").value=state.p;const sum=papers.reduce((n,x)=>n+x.lessons.length,0),done=papers.reduce((n,x,i)=>n+x.lessons.filter((l,j)=>state.done[i+":"+j]).length,0);$("total-progress").textContent=done+" / "+sum;$("progress-fill").style.width=(done/sum*100)+"%";$("progress-fill").parentElement.setAttribute("aria-valuenow",done);$("progress-fill").parentElement.setAttribute("aria-valuemax",sum);
 const c=p.lessons.filter((l,j)=>state.done[state.p+":"+j]).length;$("side-progress").textContent=c+" / "+p.lessons.length;$("mobile-chapter").innerHTML=p.lessons.map((l,j)=>'<option value="'+j+'">'+esc(l.label+"｜"+l.title)+'</option>').join("");$("mobile-chapter").value=state.s;$("mobile-chapter").hidden=!p.lessons.length;
 const query=$("search").value.trim().toLowerCase();$("toc").innerHTML=p.lessons.map((l,j)=>({l,j})).filter(({l})=>!query||(l.title+l.label+l.body).toLowerCase().includes(query)).map(({l,j})=>'<button class="chapter '+(j===state.s?"active":"")+'" data-s="'+j+'" '+(j===state.s?'aria-current="step"':'')+'><span class="n">'+String(j+1).padStart(2,"0")+'</span><span>'+esc(l.label||l.title)+'</span><span class="tick">'+(state.done[state.p+":"+j]?"✓":"")+'</span></button>').join("");$("toc").querySelectorAll("button").forEach(b=>b.onclick=()=>setLesson(b.dataset.s));
